@@ -1,0 +1,1056 @@
+{
+  "version": "2.0.0",
+  "templates": [
+    {
+      "slug": "drake",
+      "name": "Drake Hotline Bling",
+      "description": "Drake disapproves of top option, approves of bottom option. Classic comparison meme.",
+      "category": "comparison",
+      "template_type": "comparison",
+      "tags": ["drake", "choice", "comparison", "approval", "disapproval"],
+      "image_file": "drake.jpg",
+      "width": 920,
+      "height": 920,
+
+      "sentiment": ["bullish", "bearish", "neutral"],
+      "emotions": ["sarcasm", "fomo"],
+      "humor_type": "comparison",
+      "crypto_tags": ["trading", "dyor", "choice", "strategy", "tradfi", "defi"],
+      "best_for": [
+        "comparing trading strategies",
+        "showing bad vs good choices",
+        "TradFi vs DeFi comparisons",
+        "sarcastic takes on common behavior"
+      ],
+      "crypto_examples": [
+        {"top": "Selling at 2x", "bottom": "HODLing to 100x"},
+        {"top": "DYOR", "bottom": "Buying what CT said"},
+        {"top": "Taking profits", "bottom": "Diamond hands forever"},
+        {"top": "2% annual returns", "bottom": "2000% daily volatility"},
+        {"top": "Buying BTC on exchange", "bottom": "Buying through BlackRock ETF like a boomer"}
+      ],
+
+      "ai_context": "Two-panel meme. Top panel: Drake looks away disapprovingly. Bottom panel: Drake points approvingly. Use for showing a bad/common choice vs a better/smarter choice. In crypto context: compare trading strategies, TradFi vs DeFi, paper hands vs diamond hands.",
+      "text_zones": [
+        {
+          "zone_name": "top",
+          "description": "The rejected/bad option",
+          "position": {"x": 0.5, "y": 0.05, "width": 0.45, "height": 0.4, "is_relative": true},
+          "style": {
+            "font_size": 28,
+            "font_color": "#000000",
+            "stroke_color": "#FFFFFF",
+            "stroke_width": 1,
+            "uppercase": false,
+            "align_horizontal": "center",
+            "align_vertical": "center"
+          }
+        },
+        {
+          "zone_name": "bottom",
+          "description": "The approved/good option",
+          "position": {"x": 0.5, "y": 0.55, "width": 0.45, "height": 0.4, "is_relative": true},
+          "style": {
+            "font_size": 28,
+            "font_color": "#000000",
+            "stroke_color": "#FFFFFF",
+            "stroke_width": 1,
+            "uppercase": false,
+            "align_horizontal": "center",
+            "align_vertical": "center"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "distracted-boyfriend",
+      "name": "Distracted Boyfriend",
+      "description": "Man looks at other woman while girlfriend looks disapprovingly. Shows temptation or shifting attention.",
+      "category": "comparison",
+      "template_type": "label",
+      "tags": ["distracted", "boyfriend", "cheating", "temptation", "attention"],
+      "image_file": "distracted-boyfriend.jpg",
+      "width": 1200,
+      "height": 800,
+
+      "sentiment": ["bullish", "bearish", "neutral"],
+      "emotions": ["fomo", "sarcasm"],
+      "humor_type": "label",
+      "crypto_tags": ["fomo", "shitcoin", "memecoin", "narrative", "trading", "degen"],
+      "best_for": [
+        "FOMO on new coins",
+        "abandoning safe investments for risky ones",
+        "narrative rotation",
+        "degen behavior"
+      ],
+      "crypto_examples": [
+        {"left": "New memecoin", "center": "My portfolio", "right": "My stablecoin bag"},
+        {"left": "Shitcoin with dog logo", "center": "Me", "right": "401k retirement plan"},
+        {"left": "New narrative", "center": "CT", "right": "Previous narrative"},
+        {"left": "100x leverage", "center": "Degen trader", "right": "Risk management"}
+      ],
+
+      "ai_context": "Three people: boyfriend (center) looking at another woman (left) while his girlfriend (right) looks disapprovingly. In crypto: shows FOMO, abandoning stable investments for risky ones, or chasing new narratives/memecoins.",
+      "text_zones": [
+        {
+          "zone_name": "left",
+          "description": "The temptation/distraction (woman in red)",
+          "position": {"x": 0.02, "y": 0.6, "width": 0.25, "height": 0.35, "is_relative": true},
+          "style": {"font_size": 22, "uppercase": false}
+        },
+        {
+          "zone_name": "center",
+          "description": "The one being distracted (boyfriend)",
+          "position": {"x": 0.35, "y": 0.65, "width": 0.25, "height": 0.3, "is_relative": true},
+          "style": {"font_size": 22, "uppercase": false}
+        },
+        {
+          "zone_name": "right",
+          "description": "The neglected one (girlfriend)",
+          "position": {"x": 0.7, "y": 0.55, "width": 0.28, "height": 0.4, "is_relative": true},
+          "style": {"font_size": 22, "uppercase": false}
+        }
+      ]
+    },
+    {
+      "slug": "two-buttons",
+      "name": "Two Buttons",
+      "description": "Sweating guy trying to choose between two buttons. Shows difficult choice or dilemma.",
+      "category": "choice",
+      "template_type": "comparison",
+      "tags": ["buttons", "choice", "dilemma", "sweating", "decision"],
+      "image_file": "two-buttons.png",
+      "width": 600,
+      "height": 508,
+
+      "sentiment": ["neutral"],
+      "emotions": ["fomo", "panic"],
+      "humor_type": "comparison",
+      "crypto_tags": ["fomo", "trading", "decision", "take-profit", "hodl"],
+      "best_for": [
+        "FOMO vs waiting for dip",
+        "take profit vs hold",
+        "trading dilemmas",
+        "impossible choices"
+      ],
+      "crypto_examples": [
+        {"left": "FOMO in now", "right": "Wait for dip"},
+        {"left": "Take profit", "right": "Let it ride"},
+        {"left": "Sell before rug", "right": "Diamond hands"},
+        {"left": "Buy the dip", "right": "It might dip more"}
+      ],
+
+      "ai_context": "Person sweating while trying to choose between two buttons. In crypto: FOMO decisions, take profit vs hold dilemmas, timing decisions.",
+      "text_zones": [
+        {
+          "zone_name": "left",
+          "description": "Left button option",
+          "position": {"x": 0.08, "y": 0.1, "width": 0.35, "height": 0.15, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false, "font_color": "#000000", "stroke_width": 0}
+        },
+        {
+          "zone_name": "right",
+          "description": "Right button option",
+          "position": {"x": 0.55, "y": 0.1, "width": 0.35, "height": 0.15, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false, "font_color": "#000000", "stroke_width": 0}
+        }
+      ]
+    },
+    {
+      "slug": "this-is-fine",
+      "name": "This Is Fine",
+      "description": "Dog sitting in burning room saying 'This is fine'. Shows denial or acceptance of disaster.",
+      "category": "reaction",
+      "template_type": "reaction",
+      "tags": ["fire", "fine", "denial", "disaster", "calm"],
+      "image_file": "this-is-fine.png",
+      "width": 580,
+      "height": 282,
+
+      "sentiment": ["bearish"],
+      "emotions": ["copium", "panic", "sarcasm"],
+      "humor_type": "reaction",
+      "crypto_tags": ["copium", "crash", "dump", "liquidation", "bear-market", "portfolio", "gas-fees", "exchange-collapse"],
+      "best_for": [
+        "portfolio crashes",
+        "market dumps",
+        "exchange problems",
+        "gas fee pain",
+        "denial of losses",
+        "CEX withdrawal pauses"
+      ],
+      "crypto_examples": [
+        {"top": "Portfolio down 80%"},
+        {"top": "Exchange paused withdrawals"},
+        {"top": "Paying $200 gas to mint free NFT"},
+        {"top": "Transaction pending for 6 hours"},
+        {"top": "Halving happened, price went down"},
+        {"top": "My leverage position"}
+      ],
+
+      "ai_context": "Dog sits calmly in a room on fire, saying 'This is fine'. KEY COPIUM MEME. Use for denial about bad situations: portfolio crashes, exchange issues, high gas fees, market dumps. Perfect for bearish situations where someone pretends everything is okay.",
+      "text_zones": [
+        {
+          "zone_name": "top",
+          "description": "The situation/context",
+          "position": {"x": 0.05, "y": 0.02, "width": 0.9, "height": 0.2, "is_relative": true},
+          "style": {"font_size": 24, "uppercase": true}
+        }
+      ]
+    },
+    {
+      "slug": "expanding-brain",
+      "name": "Expanding Brain",
+      "description": "Multiple panels showing increasingly 'enlightened' brain with increasingly absurd ideas.",
+      "category": "progression",
+      "template_type": "progression",
+      "tags": ["brain", "expanding", "intelligence", "progression", "absurd"],
+      "image_file": "expanding-brain.png",
+      "width": 600,
+      "height": 800,
+
+      "sentiment": ["bullish", "neutral"],
+      "emotions": ["sarcasm", "copium", "euphoria"],
+      "humor_type": "progression",
+      "crypto_tags": ["hodl", "copium", "diamond-hands", "trading", "cycles", "moonboy"],
+      "best_for": [
+        "HODL progression",
+        "copium levels",
+        "trading 'wisdom'",
+        "cycle understanding",
+        "moonboy takes"
+      ],
+      "crypto_examples": [
+        {
+          "panel1": "Sell when it dips",
+          "panel2": "HODL through volatility",
+          "panel3": "Buy every dip",
+          "panel4": "What is selling?"
+        },
+        {
+          "panel1": "It's just a correction",
+          "panel2": "It's accumulation phase",
+          "panel3": "I'm in it for the tech",
+          "panel4": "This is actually good for Bitcoin"
+        },
+        {
+          "panel1": "Buy before halving",
+          "panel2": "Buy after halving",
+          "panel3": "Halving is priced in",
+          "panel4": "Number go up anyway"
+        }
+      ],
+
+      "ai_context": "Multi-panel meme showing brain expanding/glowing more with each panel. In crypto: perfect for HODL progression, copium levels, or increasingly absurd bullish takes. Can be ironic (copium) or genuinely bullish.",
+      "text_zones": [
+        {
+          "zone_name": "panel1",
+          "description": "Normal/basic idea",
+          "position": {"x": 0.02, "y": 0.02, "width": 0.45, "height": 0.22, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false}
+        },
+        {
+          "zone_name": "panel2",
+          "description": "Slightly smarter idea",
+          "position": {"x": 0.02, "y": 0.26, "width": 0.45, "height": 0.22, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false}
+        },
+        {
+          "zone_name": "panel3",
+          "description": "Big brain idea",
+          "position": {"x": 0.02, "y": 0.51, "width": 0.45, "height": 0.22, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false}
+        },
+        {
+          "zone_name": "panel4",
+          "description": "Galaxy brain idea (ironic/absurd)",
+          "position": {"x": 0.02, "y": 0.76, "width": 0.45, "height": 0.22, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false}
+        }
+      ]
+    },
+    {
+      "slug": "change-my-mind",
+      "name": "Change My Mind",
+      "description": "Steven Crowder sitting at table with sign. States a controversial or strong opinion.",
+      "category": "opinion",
+      "template_type": "classic",
+      "tags": ["opinion", "debate", "crowder", "controversial", "statement"],
+      "image_file": "change-my-mind.png",
+      "width": 640,
+      "height": 427,
+
+      "sentiment": ["neutral"],
+      "emotions": ["sarcasm"],
+      "humor_type": "reaction",
+      "crypto_tags": ["btc", "eth", "maxi", "opinion", "debate"],
+      "best_for": [
+        "controversial crypto opinions",
+        "maxi takes",
+        "hot takes",
+        "obvious truths presented as debatable"
+      ],
+      "crypto_examples": [
+        {"sign": "ETH is better than BTC"},
+        {"sign": "TA is astrology for men"},
+        {"sign": "All altcoins are shitcoins"},
+        {"sign": "DeFi is the future of finance"}
+      ],
+
+      "ai_context": "Man sitting at table with sign that ends with 'Change My Mind'. Use for hot takes, controversial opinions, or obvious truths presented as debatable. In crypto: maxi opinions, trading philosophy debates.",
+      "text_zones": [
+        {
+          "zone_name": "sign",
+          "description": "The opinion/statement on the sign",
+          "position": {"x": 0.1, "y": 0.65, "width": 0.5, "height": 0.2, "is_relative": true},
+          "style": {"font_size": 20, "uppercase": false, "font_color": "#000000", "stroke_width": 0}
+        }
+      ]
+    },
+    {
+      "slug": "uno-draw-25",
+      "name": "UNO Draw 25",
+      "description": "Person choosing between doing something or drawing 25 cards. They choose 25 cards.",
+      "category": "choice",
+      "template_type": "comparison",
+      "tags": ["uno", "cards", "refuse", "stubborn", "choice"],
+      "image_file": "uno-draw-25.png",
+      "width": 500,
+      "height": 494,
+
+      "sentiment": ["bearish", "neutral"],
+      "emotions": ["sarcasm", "copium"],
+      "humor_type": "comparison",
+      "crypto_tags": ["hodl", "diamond-hands", "stubborn", "dyor"],
+      "best_for": [
+        "refusing to sell",
+        "stubbornness",
+        "diamond hands behavior",
+        "refusing to DYOR"
+      ],
+      "crypto_examples": [
+        {"action": "Take profits"},
+        {"action": "Admit the project is dead"},
+        {"action": "Use a stop loss"},
+        {"action": "Read the whitepaper"}
+      ],
+
+      "ai_context": "UNO card shows a simple action OR 'Draw 25 cards'. Person holding many cards chose to draw 25 rather than do the action. In crypto: things traders refuse to do like taking profits, admitting losses, using stop losses.",
+      "text_zones": [
+        {
+          "zone_name": "action",
+          "description": "The action to avoid",
+          "position": {"x": 0.05, "y": 0.15, "width": 0.4, "height": 0.25, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false, "font_color": "#000000", "stroke_width": 0}
+        }
+      ]
+    },
+    {
+      "slug": "is-this-a-pigeon",
+      "name": "Is This a Pigeon?",
+      "description": "Anime character pointing at butterfly asking if it's a pigeon. Shows misidentification.",
+      "category": "confusion",
+      "template_type": "label",
+      "tags": ["anime", "pigeon", "butterfly", "confusion", "wrong"],
+      "image_file": "is-this-a-pigeon.png",
+      "width": 640,
+      "height": 480,
+
+      "sentiment": ["neutral", "bearish"],
+      "emotions": ["sarcasm", "panic"],
+      "humor_type": "label",
+      "crypto_tags": ["retail", "fud", "misunderstanding", "newbie"],
+      "best_for": [
+        "retail misunderstanding market",
+        "confusing FUD with real news",
+        "newbie mistakes",
+        "misidentifying signals"
+      ],
+      "crypto_examples": [
+        {"person": "Retail", "butterfly": "Red candle", "caption": "Is this the end of crypto?"},
+        {"person": "Newbie", "butterfly": "-5% dip", "caption": "Is this a crash?"},
+        {"person": "CT", "butterfly": "Any news", "caption": "Is this bullish?"}
+      ],
+
+      "ai_context": "Anime character confidently points at a butterfly and asks 'Is this a pigeon?'. In crypto: retail misunderstanding market movements, confusing normal volatility with crashes, or misidentifying signals.",
+      "text_zones": [
+        {
+          "zone_name": "person",
+          "description": "Who is confused",
+          "position": {"x": 0.1, "y": 0.7, "width": 0.3, "height": 0.15, "is_relative": true},
+          "style": {"font_size": 22, "uppercase": false}
+        },
+        {
+          "zone_name": "butterfly",
+          "description": "What they're looking at",
+          "position": {"x": 0.55, "y": 0.15, "width": 0.35, "height": 0.15, "is_relative": true},
+          "style": {"font_size": 22, "uppercase": false}
+        },
+        {
+          "zone_name": "caption",
+          "description": "Their wrong conclusion (Is this a...?)",
+          "position": {"x": 0.15, "y": 0.85, "width": 0.7, "height": 0.12, "is_relative": true},
+          "style": {"font_size": 24, "uppercase": false}
+        }
+      ]
+    },
+    {
+      "slug": "batman-slapping-robin",
+      "name": "Batman Slapping Robin",
+      "description": "Batman slaps Robin for saying something stupid or annoying.",
+      "category": "reaction",
+      "template_type": "dialogue",
+      "tags": ["batman", "robin", "slap", "shut up", "correction"],
+      "image_file": "batman-slapping-robin.png",
+      "width": 600,
+      "height": 407,
+
+      "sentiment": ["neutral"],
+      "emotions": ["sarcasm"],
+      "humor_type": "dialogue",
+      "crypto_tags": ["hodl", "dyor", "newbie", "advice"],
+      "best_for": [
+        "correcting bad crypto advice",
+        "HODL reminders",
+        "shutting down paper hands",
+        "crypto wisdom"
+      ],
+      "crypto_examples": [
+        {"robin": "I'll just sell the dip—", "batman": "HODL!"},
+        {"robin": "This influencer said—", "batman": "DYOR!"},
+        {"robin": "It's only down 10%—", "batman": "Zoom out!"},
+        {"robin": "I'll use 100x lever—", "batman": "That's how you get rekt!"}
+      ],
+
+      "ai_context": "Robin says something, Batman slaps him and responds. In crypto: correcting bad trading decisions, reminding to HODL, shutting down paper hands mentality.",
+      "text_zones": [
+        {
+          "zone_name": "robin",
+          "description": "What Robin says (the dumb thing)",
+          "position": {"x": 0.02, "y": 0.02, "width": 0.4, "height": 0.25, "is_relative": true},
+          "style": {"font_size": 20, "uppercase": false}
+        },
+        {
+          "zone_name": "batman",
+          "description": "Batman's response (the correction)",
+          "position": {"x": 0.55, "y": 0.02, "width": 0.43, "height": 0.25, "is_relative": true},
+          "style": {"font_size": 20, "uppercase": false}
+        }
+      ]
+    },
+    {
+      "slug": "sad-pablo-escobar",
+      "name": "Sad Pablo Escobar",
+      "description": "Pablo Escobar waiting alone and sad. Shows loneliness or waiting for something.",
+      "category": "reaction",
+      "template_type": "reaction",
+      "tags": ["pablo", "escobar", "waiting", "sad", "lonely", "bored"],
+      "image_file": "sad-pablo-escobar.png",
+      "width": 720,
+      "height": 709,
+
+      "sentiment": ["bearish"],
+      "emotions": ["depression", "copium"],
+      "humor_type": "reaction",
+      "crypto_tags": ["waiting", "altcoin", "recovery", "bear-market", "missed-opportunity", "liquidation"],
+      "best_for": [
+        "waiting for altcoin recovery",
+        "bear market depression",
+        "missed opportunities",
+        "post-liquidation sadness",
+        "waiting for pump"
+      ],
+      "crypto_examples": [
+        {"top": "Waiting for my altcoin to recover"},
+        {"top": "Me after selling BTC at $20k"},
+        {"top": "Waiting for altseason"},
+        {"top": "Me after getting liquidated"},
+        {"top": "Waiting for my $LUNA to recover"}
+      ],
+
+      "ai_context": "Pablo Escobar standing alone looking sad/bored. KEY DEPRESSION MEME. Use for waiting for something that won't come: altcoin recovery, missed pumps, bear market depression, post-liquidation regret.",
+      "text_zones": [
+        {
+          "zone_name": "top",
+          "description": "The situation",
+          "position": {"x": 0.05, "y": 0.02, "width": 0.9, "height": 0.15, "is_relative": true},
+          "style": {"font_size": 28, "uppercase": true}
+        }
+      ]
+    },
+    {
+      "slug": "woman-yelling-at-cat",
+      "name": "Woman Yelling at Cat",
+      "description": "Angry woman pointing at confused cat at dinner table. Shows accusation vs confused innocence.",
+      "category": "comparison",
+      "template_type": "comparison",
+      "tags": ["woman", "cat", "yelling", "argument", "accusation", "confused"],
+      "image_file": "woman-yelling-at-cat.png",
+      "width": 680,
+      "height": 383,
+
+      "sentiment": ["neutral", "bearish"],
+      "emotions": ["panic", "sarcasm"],
+      "humor_type": "comparison",
+      "crypto_tags": ["blame", "dyor", "argument", "accusation", "rug"],
+      "best_for": [
+        "blaming others for losses",
+        "DYOR arguments",
+        "accusation vs defense",
+        "rug pull blame"
+      ],
+      "crypto_examples": [
+        {"left": "You said it was safe!", "right": "DYOR"},
+        {"left": "You shilled this shitcoin!", "right": "NFA"},
+        {"left": "The devs rugged us!", "right": "It was an obvious scam"},
+        {"left": "Why didn't you tell me to sell!", "right": "I said DYOR"}
+      ],
+
+      "ai_context": "Split image: angry woman yelling/pointing on left, confused cat sitting at dinner table on right. In crypto: blaming others for losses vs DYOR defense, rug pull accusations, influencer blame.",
+      "text_zones": [
+        {
+          "zone_name": "left",
+          "description": "What the angry person says",
+          "position": {"x": 0.02, "y": 0.02, "width": 0.48, "height": 0.2, "is_relative": true},
+          "style": {"font_size": 22, "uppercase": false}
+        },
+        {
+          "zone_name": "right",
+          "description": "The cat's confused response/thought",
+          "position": {"x": 0.52, "y": 0.02, "width": 0.46, "height": 0.2, "is_relative": true},
+          "style": {"font_size": 22, "uppercase": false}
+        }
+      ]
+    },
+    {
+      "slug": "stonks",
+      "name": "Stonks",
+      "description": "Meme man with rising graph. Sarcastically shows bad financial or business decisions.",
+      "category": "reaction",
+      "template_type": "classic",
+      "tags": ["stonks", "stocks", "money", "business", "meme man", "success"],
+      "image_file": "stonks.png",
+      "width": 680,
+      "height": 499,
+
+      "sentiment": ["bullish", "neutral"],
+      "emotions": ["sarcasm", "euphoria"],
+      "humor_type": "reaction",
+      "crypto_tags": ["pump", "gains", "trading", "success", "ironic", "degen"],
+      "best_for": [
+        "ironic trading wins",
+        "sarcastic success",
+        "degen trades that worked",
+        "actual gains celebration"
+      ],
+      "crypto_examples": [
+        {"top": "Bought high, sold higher"},
+        {"top": "100x leverage worked"},
+        {"top": "Aped into shitcoin, it pumped"},
+        {"top": "Bought the exact bottom"},
+        {"top": "Sold right before the rug"}
+      ],
+
+      "ai_context": "Meme Man (Stonks guy) in front of rising stock graph. Use sarcastically for terrible decisions that somehow worked, or ironically for actual good trades. KEY EUPHORIA/SARCASM MEME for crypto wins.",
+      "text_zones": [
+        {
+          "zone_name": "top",
+          "description": "The 'smart' financial move",
+          "position": {"x": 0.05, "y": 0.02, "width": 0.9, "height": 0.18, "is_relative": true},
+          "style": {"font_size": 26, "uppercase": true}
+        }
+      ]
+    },
+    {
+      "slug": "not-stonks",
+      "name": "Not Stonks",
+      "description": "Meme man with falling graph. Shows actual bad financial decisions.",
+      "category": "reaction",
+      "template_type": "classic",
+      "tags": ["stonks", "stocks", "loss", "failure", "meme man", "bad"],
+      "image_file": "not-stonks.png",
+      "width": 680,
+      "height": 499,
+
+      "sentiment": ["bearish"],
+      "emotions": ["depression", "sarcasm"],
+      "humor_type": "reaction",
+      "crypto_tags": ["dump", "loss", "rekt", "liquidation", "rug", "paper-hands"],
+      "best_for": [
+        "trading losses",
+        "bad decisions",
+        "getting rekt",
+        "rug pulls",
+        "paper hands regret"
+      ],
+      "crypto_examples": [
+        {"top": "Bought ETH at $4800"},
+        {"top": "Sold BTC at $20k, now it's $100k"},
+        {"top": "Used 100x leverage"},
+        {"top": "Left crypto on exchange"},
+        {"top": "Sold the bottom, it pumped 10x"}
+      ],
+
+      "ai_context": "Meme Man looking sad with falling stock graph. KEY DEPRESSION/REKT MEME. Use for genuinely bad decisions, losses, liquidations, rug pulls, or selling before pumps.",
+      "text_zones": [
+        {
+          "zone_name": "top",
+          "description": "The bad situation",
+          "position": {"x": 0.05, "y": 0.02, "width": 0.9, "height": 0.18, "is_relative": true},
+          "style": {"font_size": 26, "uppercase": true}
+        }
+      ]
+    },
+    {
+      "slug": "always-has-been",
+      "name": "Always Has Been",
+      "description": "Astronaut realizes something about Earth, second astronaut says 'Always has been'.",
+      "category": "revelation",
+      "template_type": "dialogue",
+      "tags": ["astronaut", "space", "gun", "revelation", "truth", "always"],
+      "image_file": "always-has-been.png",
+      "width": 750,
+      "height": 500,
+
+      "sentiment": ["neutral"],
+      "emotions": ["sarcasm"],
+      "humor_type": "revelation",
+      "crypto_tags": ["cycles", "speculation", "truth", "obvious"],
+      "best_for": [
+        "revealing obvious truths",
+        "cycle realizations",
+        "crypto nature revelations",
+        "sarcastic truths"
+      ],
+      "crypto_examples": [
+        {"astronaut1": "Wait, it's all speculation?", "astronaut2": "Always has been"},
+        {"astronaut1": "Wait, it's all manipulation?", "astronaut2": "Always has been"},
+        {"astronaut1": "Wait, the cycles repeat?", "astronaut2": "Always has been"},
+        {"astronaut1": "Wait, CT is just gambling?", "astronaut2": "Always has been"}
+      ],
+
+      "ai_context": "Two astronauts in space looking at Earth. First realizes something shocking, second points gun and says 'Always has been'. In crypto: revelations about market manipulation, cycles, speculation nature.",
+      "text_zones": [
+        {
+          "zone_name": "astronaut1",
+          "description": "First astronaut's realization (Wait, it's all X?)",
+          "position": {"x": 0.02, "y": 0.75, "width": 0.45, "height": 0.2, "is_relative": true},
+          "style": {"font_size": 20, "uppercase": false}
+        },
+        {
+          "zone_name": "astronaut2",
+          "description": "Second astronaut's response (Always has been)",
+          "position": {"x": 0.55, "y": 0.75, "width": 0.43, "height": 0.2, "is_relative": true},
+          "style": {"font_size": 20, "uppercase": false}
+        }
+      ]
+    },
+    {
+      "slug": "gru-plan",
+      "name": "Gru's Plan",
+      "description": "Gru presents plan that backfires. Three good points, fourth reveals the flaw.",
+      "category": "progression",
+      "template_type": "progression",
+      "tags": ["gru", "plan", "backfire", "despicable me", "realization"],
+      "image_file": "gru-plan.png",
+      "width": 700,
+      "height": 700,
+
+      "sentiment": ["bearish", "neutral"],
+      "emotions": ["panic", "fomo", "sarcasm"],
+      "humor_type": "progression",
+      "crypto_tags": ["trading", "plan", "backfire", "liquidation", "degen", "fomo"],
+      "best_for": [
+        "trading plans that backfire",
+        "degen strategies",
+        "FOMO regret",
+        "leverage disasters"
+      ],
+      "crypto_examples": [
+        {
+          "panel1": "Buy the dip",
+          "panel2": "It dips more",
+          "panel3": "Buy more dip",
+          "panel4": "Liquidated"
+        },
+        {
+          "panel1": "Buy BTC before ETF",
+          "panel2": "ETF approved",
+          "panel3": "Price dumps",
+          "panel4": "Price dumps"
+        },
+        {
+          "panel1": "Ape into memecoin",
+          "panel2": "It pumps 10x",
+          "panel3": "Don't sell, want more",
+          "panel4": "Rug pull"
+        }
+      ],
+
+      "ai_context": "Four panel: Gru happily presents steps 1-3 of plan, then realizes step 4 is bad and looks shocked. In crypto: trading plans that backfire, FOMO decisions, leverage disasters.",
+      "text_zones": [
+        {
+          "zone_name": "panel1",
+          "description": "Step 1 (good)",
+          "position": {"x": 0.55, "y": 0.05, "width": 0.4, "height": 0.18, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false}
+        },
+        {
+          "zone_name": "panel2",
+          "description": "Step 2 (good)",
+          "position": {"x": 0.55, "y": 0.28, "width": 0.4, "height": 0.18, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false}
+        },
+        {
+          "zone_name": "panel3",
+          "description": "Step 3 (the twist - bad consequence)",
+          "position": {"x": 0.55, "y": 0.52, "width": 0.4, "height": 0.18, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false}
+        },
+        {
+          "zone_name": "panel4",
+          "description": "Step 4 (same as 3 - Gru realizes)",
+          "position": {"x": 0.55, "y": 0.77, "width": 0.4, "height": 0.18, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false}
+        }
+      ]
+    },
+    {
+      "slug": "one-does-not-simply",
+      "name": "One Does Not Simply",
+      "description": "Boromir explaining that something is not easy to do.",
+      "category": "explanation",
+      "template_type": "classic",
+      "tags": ["boromir", "lotr", "mordor", "impossible", "difficult"],
+      "image_file": "one-does-not-simply.png",
+      "width": 568,
+      "height": 335,
+
+      "sentiment": ["neutral"],
+      "emotions": ["sarcasm"],
+      "humor_type": "reaction",
+      "crypto_tags": ["trading", "timing", "difficult"],
+      "best_for": [
+        "things that seem easy but aren't",
+        "trading difficulties",
+        "timing the market"
+      ],
+      "crypto_examples": [
+        {"top": "One does not simply", "bottom": "Time the market"},
+        {"top": "One does not simply", "bottom": "Take profits"},
+        {"top": "One does not simply", "bottom": "Stop checking the chart"},
+        {"top": "One does not simply", "bottom": "HODL through a -90% crash"}
+      ],
+
+      "ai_context": "Boromir from Lord of the Rings explaining something is not as simple as it seems. In crypto: timing the market, taking profits, HODLing through crashes.",
+      "text_zones": [
+        {
+          "zone_name": "top",
+          "description": "One does not simply",
+          "position": {"x": 0.05, "y": 0.02, "width": 0.9, "height": 0.15, "is_relative": true},
+          "style": {"font_size": 28, "uppercase": true}
+        },
+        {
+          "zone_name": "bottom",
+          "description": "The difficult thing",
+          "position": {"x": 0.05, "y": 0.82, "width": 0.9, "height": 0.15, "is_relative": true},
+          "style": {"font_size": 28, "uppercase": true}
+        }
+      ]
+    },
+    {
+      "slug": "clown-applying-makeup",
+      "name": "Clown Applying Makeup",
+      "description": "Person progressively applying clown makeup, becoming more of a clown with each panel.",
+      "category": "progression",
+      "template_type": "progression",
+      "tags": ["clown", "makeup", "progression", "self-deception", "copium"],
+      "image_file": "clown-applying-makeup.png",
+      "width": 600,
+      "height": 800,
+
+      "sentiment": ["bearish"],
+      "emotions": ["copium", "sarcasm"],
+      "humor_type": "progression",
+      "crypto_tags": ["copium", "denial", "self-deception", "rug", "shitcoin", "influencer"],
+      "best_for": [
+        "copium progression",
+        "self-deception stages",
+        "trusting influencers",
+        "buying obvious rugs",
+        "denial phases"
+      ],
+      "crypto_examples": [
+        {
+          "panel1": "It's just a correction",
+          "panel2": "It will recover soon",
+          "panel3": "I'm in it for the tech",
+          "panel4": "This is actually good for Bitcoin"
+        },
+        {
+          "panel1": "This influencer seems legit",
+          "panel2": "He has millions of followers",
+          "panel3": "His calls are mostly right",
+          "panel4": "He dumped on his followers"
+        },
+        {
+          "panel1": "Liquidity is locked",
+          "panel2": "Dev is doxxed",
+          "panel3": "Community is strong",
+          "panel4": "It was a rug pull"
+        }
+      ],
+
+      "ai_context": "Person progressively applying clown makeup across 4 panels, becoming more of a clown. KEY COPIUM MEME. Perfect for showing progressive self-deception: copium phases, trusting influencers, buying obvious rugs.",
+      "text_zones": [
+        {
+          "zone_name": "panel1",
+          "description": "First stage of delusion",
+          "position": {"x": 0.52, "y": 0.02, "width": 0.45, "height": 0.22, "is_relative": true},
+          "style": {"font_size": 16, "uppercase": false}
+        },
+        {
+          "zone_name": "panel2",
+          "description": "Second stage",
+          "position": {"x": 0.52, "y": 0.26, "width": 0.45, "height": 0.22, "is_relative": true},
+          "style": {"font_size": 16, "uppercase": false}
+        },
+        {
+          "zone_name": "panel3",
+          "description": "Third stage",
+          "position": {"x": 0.52, "y": 0.51, "width": 0.45, "height": 0.22, "is_relative": true},
+          "style": {"font_size": 16, "uppercase": false}
+        },
+        {
+          "zone_name": "panel4",
+          "description": "Full clown realization",
+          "position": {"x": 0.52, "y": 0.76, "width": 0.45, "height": 0.22, "is_relative": true},
+          "style": {"font_size": 16, "uppercase": false}
+        }
+      ]
+    },
+    {
+      "slug": "panik-kalm-panik",
+      "name": "Panik Kalm Panik",
+      "description": "Three panel showing panic, then calm, then panic again.",
+      "category": "progression",
+      "template_type": "progression",
+      "tags": ["panic", "calm", "meme man", "emotional", "rollercoaster"],
+      "image_file": "panik-kalm-panik.png",
+      "width": 600,
+      "height": 600,
+
+      "sentiment": ["bearish", "neutral"],
+      "emotions": ["panic", "sarcasm"],
+      "humor_type": "progression",
+      "crypto_tags": ["volatility", "crash", "recovery", "dump", "emotional"],
+      "best_for": [
+        "market volatility",
+        "emotional trading",
+        "false recoveries",
+        "panic-calm-panic cycles"
+      ],
+      "crypto_examples": [
+        {
+          "panel1": "BTC -10%",
+          "panel2": "It recovered",
+          "panel3": "-20%"
+        },
+        {
+          "panel1": "Exchange maintenance",
+          "panel2": "It's back online",
+          "panel3": "Withdrawals paused"
+        },
+        {
+          "panel1": "Portfolio down 50%",
+          "panel2": "Dead cat bounce",
+          "panel3": "Down 80%"
+        }
+      ],
+
+      "ai_context": "Three panel meme: Panik (worried meme man) → Kalm (relaxed) → Panik (worried again). In crypto: market volatility, false recoveries, exchange issues.",
+      "text_zones": [
+        {
+          "zone_name": "panel1",
+          "description": "First panic situation",
+          "position": {"x": 0.52, "y": 0.05, "width": 0.45, "height": 0.25, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false}
+        },
+        {
+          "zone_name": "panel2",
+          "description": "The calming moment",
+          "position": {"x": 0.52, "y": 0.37, "width": 0.45, "height": 0.25, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false}
+        },
+        {
+          "zone_name": "panel3",
+          "description": "Back to panic",
+          "position": {"x": 0.52, "y": 0.7, "width": 0.45, "height": 0.25, "is_relative": true},
+          "style": {"font_size": 18, "uppercase": false}
+        }
+      ]
+    },
+    {
+      "slug": "surprised-pikachu",
+      "name": "Surprised Pikachu",
+      "description": "Pikachu with shocked/surprised face. Shows obvious outcome that someone didn't expect.",
+      "category": "reaction",
+      "template_type": "reaction",
+      "tags": ["pikachu", "pokemon", "surprised", "shocked", "obvious"],
+      "image_file": "surprised-pikachu.png",
+      "width": 640,
+      "height": 480,
+
+      "sentiment": ["neutral", "bearish"],
+      "emotions": ["sarcasm"],
+      "humor_type": "reaction",
+      "crypto_tags": ["rug", "scam", "obvious", "predictable", "influencer"],
+      "best_for": [
+        "obvious outcomes",
+        "predictable rug pulls",
+        "scam surprises",
+        "influencer dumps"
+      ],
+      "crypto_examples": [
+        {"top": "Invested in obvious scam", "bottom": ""},
+        {"top": "Influencer dumped on followers", "bottom": ""},
+        {"top": "SEC didn't approve ETF (again)", "bottom": ""},
+        {"top": "Anonymous dev rugged", "bottom": ""},
+        {"top": "100x leverage got liquidated", "bottom": ""}
+      ],
+
+      "ai_context": "Pikachu with shocked surprised face. Use for outcomes that were completely predictable but someone acts surprised. In crypto: rug pulls, scams, influencer dumps, liquidations.",
+      "text_zones": [
+        {
+          "zone_name": "top",
+          "description": "The obvious situation/action",
+          "position": {"x": 0.05, "y": 0.02, "width": 0.9, "height": 0.2, "is_relative": true},
+          "style": {"font_size": 24, "uppercase": false}
+        }
+      ]
+    },
+    {
+      "slug": "gigachad",
+      "name": "Gigachad",
+      "description": "Ultra-masculine chad figure showing supreme confidence.",
+      "category": "reaction",
+      "template_type": "reaction",
+      "tags": ["chad", "gigachad", "confidence", "alpha", "based"],
+      "image_file": "gigachad.png",
+      "width": 640,
+      "height": 640,
+
+      "sentiment": ["bullish"],
+      "emotions": ["euphoria", "sarcasm", "copium"],
+      "humor_type": "reaction",
+      "crypto_tags": ["diamond-hands", "hodl", "maxi", "saylor", "confidence", "degen"],
+      "best_for": [
+        "diamond hands energy",
+        "confident HODL",
+        "Saylor-like behavior",
+        "maxi confidence",
+        "ironic copium confidence"
+      ],
+      "crypto_examples": [
+        {"top": "Yes I bought the dip. How could you tell?"},
+        {"top": "Yes I'm down 90%. I'm not selling."},
+        {"top": "BTC dropped 20%. Time to buy another $500M."},
+        {"top": "Yes I use cold storage. How could you tell?"},
+        {"top": "Sold? I don't know that word."}
+      ],
+
+      "ai_context": "Ultra-masculine Gigachad figure radiating supreme confidence. In crypto: diamond hands energy, confident HODLing through crashes, Saylor-like buying behavior, maxi confidence. Can be ironic (copium) or genuine.",
+      "text_zones": [
+        {
+          "zone_name": "top",
+          "description": "The confident statement",
+          "position": {"x": 0.05, "y": 0.02, "width": 0.9, "height": 0.2, "is_relative": true},
+          "style": {"font_size": 24, "uppercase": false}
+        }
+      ]
+    },
+    {
+      "slug": "skeleton-waiting",
+      "name": "Skeleton Waiting",
+      "description": "Skeleton sitting at computer, waiting for something that will never come.",
+      "category": "reaction",
+      "template_type": "reaction",
+      "tags": ["skeleton", "waiting", "forever", "dead", "patient"],
+      "image_file": "skeleton-waiting.png",
+      "width": 600,
+      "height": 600,
+
+      "sentiment": ["bearish"],
+      "emotions": ["copium", "depression"],
+      "humor_type": "reaction",
+      "crypto_tags": ["waiting", "altcoin", "recovery", "pump", "halving", "altseason"],
+      "best_for": [
+        "waiting for altcoin recovery",
+        "waiting for altseason",
+        "waiting for post-halving pump",
+        "eternal copium"
+      ],
+      "crypto_examples": [
+        {"top": "Waiting for my altcoin to recover"},
+        {"top": "Waiting for altseason"},
+        {"top": "Waiting for post-halving pump"},
+        {"top": "Waiting for gas fees to go down"},
+        {"top": "Waiting for my limit order to fill"}
+      ],
+
+      "ai_context": "Skeleton sitting at computer, having waited so long they died. KEY COPIUM MEME. Perfect for waiting for things that may never come: altcoin recovery, altseason, post-halving pumps.",
+      "text_zones": [
+        {
+          "zone_name": "top",
+          "description": "What they're waiting for",
+          "position": {"x": 0.05, "y": 0.02, "width": 0.9, "height": 0.15, "is_relative": true},
+          "style": {"font_size": 22, "uppercase": false}
+        }
+      ]
+    },
+    {
+      "slug": "drowning-high-five",
+      "name": "Drowning High Five",
+      "description": "Person drowning reaches up, another person high-fives them instead of helping.",
+      "category": "reaction",
+      "template_type": "label",
+      "tags": ["drowning", "high-five", "help", "sinking", "optimism"],
+      "image_file": "drowning-high-five.png",
+      "width": 600,
+      "height": 600,
+
+      "sentiment": ["bearish"],
+      "emotions": ["copium", "depression"],
+      "humor_type": "label",
+      "crypto_tags": ["buying-dip", "copium", "crash", "optimism", "retail"],
+      "best_for": [
+        "buying the dip that keeps dipping",
+        "misplaced optimism",
+        "retail vs market",
+        "copium buying"
+      ],
+      "crypto_examples": [
+        {"drowning": "My portfolio", "highfive": "Me buying more dip"},
+        {"drowning": "Me", "highfive": "The dip"},
+        {"drowning": "Retail", "highfive": "Whales dumping"},
+        {"drowning": "My savings", "highfive": "Another shitcoin"}
+      ],
+
+      "ai_context": "Person drowning reaches up, another person high-fives them instead of helping. KEY COPIUM MEME. In crypto: buying dips that keep dipping, misplaced optimism during crashes.",
+      "text_zones": [
+        {
+          "zone_name": "drowning",
+          "description": "Who/what is drowning",
+          "position": {"x": 0.05, "y": 0.7, "width": 0.4, "height": 0.15, "is_relative": true},
+          "style": {"font_size": 20, "uppercase": false}
+        },
+        {
+          "zone_name": "highfive",
+          "description": "Who/what is high-fiving",
+          "position": {"x": 0.55, "y": 0.3, "width": 0.4, "height": 0.15, "is_relative": true},
+          "style": {"font_size": 20, "uppercase": false}
+        }
+      ]
+    }
+  ]
+}
