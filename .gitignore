@@ -54,6 +54,10 @@ generated/
 *.jpeg
 !data/meme_templates/*.png
 !data/meme_templates/*.jpg
+!data/imgflip_memes/**/*.png
+!data/imgflip_memes/**/*.jpg
+!data/imgflip_memes/**/*.jpeg
+!data/imgflip_memes/**/*.gif
 
 # Database
 *.db
