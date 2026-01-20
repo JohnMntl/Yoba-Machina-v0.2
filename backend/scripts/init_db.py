@@ -1,6 +1,6 @@
 """
 Database initialization and seeding script.
-Creates tables and populates meme templates from JSON.
+Creates tables and populates meme templates from templates_merged.json.
 """
 
 import sys
@@ -25,19 +25,35 @@ def load_templates_from_json(json_path: Path) -> list[dict]:
     return data.get("templates", [])
 
 
-def seed_template(template_data: dict) -> MemeTemplate:
-    """Create a MemeTemplate from JSON data."""
+def seed_template_merged(template_data: dict) -> MemeTemplate:
+    """Create a MemeTemplate from templates_merged.json format."""
+    # Build image path from slug
+    slug = template_data["slug"]
+
+    # Try to find the actual image file
+    images_dir = backend_dir.parent / "data" / "imgflip_memes" / "images"
+    image_path = None
+    for ext in ['.jpg', '.png', '.gif']:
+        potential_path = images_dir / f"{slug}{ext}"
+        if potential_path.exists():
+            image_path = f"images/{slug}{ext}"
+            break
+
+    if not image_path:
+        image_path = f"images/{slug}.jpg"  # Default
+
     template = MemeTemplate(
         name=template_data["name"],
-        slug=template_data["slug"],
-        description=template_data.get("description"),
-        image_path=template_data.get("image_file", ""),
+        slug=slug,
+        description=template_data.get("ai_context", ""),  # Use ai_context as description
+        external_id=template_data.get("id"),
+        image_path=image_path,
         width=template_data.get("width", 800),
         height=template_data.get("height", 600),
-        box_count=len(template_data.get("text_zones", [])),
+        box_count=template_data.get("box_count", 2),
         category=template_data.get("category"),
-        template_type=template_data.get("template_type", "classic"),
-        tags=template_data.get("tags", []),
+        template_type=template_data.get("category", "classic"),  # Use category as template_type
+        tags=[],  # Not in merged format
         crypto_tags=template_data.get("crypto_tags", []),
         sentiment=template_data.get("sentiment", []),
         emotions=template_data.get("emotions", []),
@@ -45,37 +61,38 @@ def seed_template(template_data: dict) -> MemeTemplate:
         ai_context=template_data.get("ai_context"),
         usage_pattern=template_data.get("usage_pattern"),
         best_for=template_data.get("best_for", []),
-        example_texts=template_data.get("example_texts", []),
+        example_texts=template_data.get("examples", []),  # Imgflip examples
         crypto_examples=template_data.get("crypto_examples", []),
         is_active=True,
     )
     return template
 
 
-def seed_text_zones(template: MemeTemplate, zones_data: list[dict]) -> list[TextZone]:
-    """Create TextZones for a template."""
+def seed_text_zones_merged(template: MemeTemplate, zones_data: list[dict]) -> list[TextZone]:
+    """Create TextZones from templates_merged.json format."""
     zones = []
     for i, zone_data in enumerate(zones_data):
-        position = zone_data.get("position", {})
-        style = zone_data.get("style", {})
+        # templates_merged.json has simpler zone format: {"zone": "top", "description": "..."}
+        zone_name = zone_data.get("zone") or zone_data.get("zone_name", f"zone_{i}")
 
         zone = TextZone(
             template=template,
-            zone_name=zone_data["zone_name"],
+            zone_name=zone_name,
             zone_order=i,
             description=zone_data.get("description"),
-            x=position.get("x", 0.5),
-            y=position.get("y", 0.5),
-            width=position.get("width", 0.9),
-            height=position.get("height", 0.2),
-            is_relative=position.get("is_relative", True),
-            font_size=style.get("font_size", 32),
-            font_color=style.get("font_color", "#FFFFFF"),
-            stroke_color=style.get("stroke_color", "#000000"),
-            stroke_width=style.get("stroke_width", 2),
-            align_horizontal=style.get("align_horizontal", "center"),
-            align_vertical=style.get("align_vertical", "center"),
-            uppercase=style.get("uppercase", True),
+            # Default positions - will be refined later
+            x=0.5,
+            y=0.1 + (i * 0.4),  # Stack vertically
+            width=0.9,
+            height=0.25,
+            is_relative=True,
+            font_size=32,
+            font_color="#FFFFFF",
+            stroke_color="#000000",
+            stroke_width=2,
+            align_horizontal="center",
+            align_vertical="center",
+            uppercase=True,
         )
         zones.append(zone)
 
@@ -101,7 +118,8 @@ def init_database(drop_existing: bool = False):
 def seed_templates(json_path: Path = None):
     """Seed database with templates from JSON."""
     if json_path is None:
-        json_path = backend_dir.parent / "data" / "meme_templates" / "templates.json"
+        # Default to templates_merged.json
+        json_path = backend_dir.parent / "data" / "imgflip_memes" / "templates_merged.json"
 
     if not json_path.exists():
         print(f"Error: JSON file not found: {json_path}")
@@ -129,13 +147,13 @@ def seed_templates(json_path: Path = None):
         print(f"Loading {len(templates_data)} templates from {json_path.name}...")
 
         for i, template_data in enumerate(templates_data, 1):
-            template = seed_template(template_data)
+            template = seed_template_merged(template_data)
             db.session.add(template)
             db.session.flush()  # Get template ID
 
             # Add text zones
             zones_data = template_data.get("text_zones", [])
-            zones = seed_text_zones(template, zones_data)
+            zones = seed_text_zones_merged(template, zones_data)
             for zone in zones:
                 db.session.add(zone)
 

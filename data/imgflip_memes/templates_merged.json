@@ -630,7 +630,9 @@
         {
           "text": "I am once again asking you to buy the dip"
         }
-      ]
+      ],
+      "category": "reaction",
+      "usage_pattern": "single panel with request/demand text"
     },
     {
       "id": "124822590",
@@ -781,7 +783,9 @@
           "straight": "Responsible investing",
           "exit": "YOLO into shitcoin"
         }
-      ]
+      ],
+      "category": "comparison",
+      "usage_pattern": "car = person/entity, straight road = sensible choice, exit = impulsive/preferred choice"
     },
     {
       "id": "131087935",
@@ -1088,7 +1092,9 @@
           "card": "Sell the top OR Draw 25",
           "result": "Diamond hands forever"
         }
-      ]
+      ],
+      "category": "comparison",
+      "usage_pattern": "card text = action to avoid, person holding cards = refusing to do the action"
     },
     {
       "id": "252600902",
@@ -3001,7 +3007,9 @@
         {
           "text": "Yall got any more of that hopium?"
         }
-      ]
+      ],
+      "category": "reaction",
+      "usage_pattern": "single panel showing desperate need/craving for something"
     },
     {
       "id": "91538330",
@@ -3566,7 +3574,9 @@
           "top": "Losing money",
           "bottom": "Providing exit liquidity"
         }
-      ]
+      ],
+      "category": "comparison",
+      "usage_pattern": "top = basic/normal version, bottom = fancy/sophisticated version"
     },
     {
       "id": "100777631",
@@ -4192,7 +4202,9 @@
           "her": "I bet hes thinking about other women",
           "him": "What if I had bought BTC in 2011"
         }
-      ]
+      ],
+      "category": "dialogue",
+      "usage_pattern": "woman thought = assumption, man thought = actual random/absurd thought"
     },
     {
       "id": "79132341",
@@ -4505,7 +4517,9 @@
           "pic1": "Crypto trading",
           "pic2": "Gambling"
         }
-      ]
+      ],
+      "category": "comparison",
+      "usage_pattern": "two images = supposedly different things, caption = pointing out they're identical"
     },
     {
       "id": "148909805",
@@ -4783,7 +4797,9 @@
           "top": "This is where Id put my gains",
           "bottom": "IF I HAD ANY"
         }
-      ]
+      ],
+      "category": "reaction",
+      "usage_pattern": "panel 1 = proudly showing something, panel 2 = revealing it's empty/missing"
     },
     {
       "id": "27813981",
@@ -4930,7 +4946,9 @@
         {
           "text": "Down 90% but telling family crypto is doing great"
         }
-      ]
+      ],
+      "category": "reaction",
+      "usage_pattern": "panel 1 = expectation/hope, panel 2 = painful reality with forced smile"
     },
     {
       "id": "28251713",
@@ -5249,7 +5267,9 @@
           "panel3": "In it for the tech",
           "panel4": "This is actually good for Bitcoin"
         }
-      ]
+      ],
+      "category": "progression",
+      "usage_pattern": "each panel = increasingly foolish decision, final = full clown realization"
     },
     {
       "id": "259237855",
@@ -5861,7 +5881,9 @@
           "suggestion": "Stop printing tokens",
           "result": "Thrown out window"
         }
-      ]
+      ],
+      "category": "dialogue",
+      "usage_pattern": "boss asks question, employees give suggestions, honest answer gets person thrown out"
     },
     {
       "id": "119139145",
@@ -6008,7 +6030,9 @@
         {
           "button": "APE INTO NEW MEMECOIN"
         }
-      ]
+      ],
+      "category": "reaction",
+      "usage_pattern": "button label = action, hand slamming = immediate/eager reaction"
     },
     {
       "id": "61520",
@@ -6455,7 +6479,9 @@
         {
           "text": "Look at me. Im the whale now."
         }
-      ]
+      ],
+      "category": "dialogue",
+      "usage_pattern": "person takes control, declares themselves the new leader/owner"
     },
     {
       "id": "89370399",
@@ -6604,7 +6630,9 @@
         {
           "text": "Cant get rugged if you are the rug"
         }
-      ]
+      ],
+      "category": "reaction",
+      "usage_pattern": "top = flawed logic premise, bottom = sarcastic 'smart' conclusion"
     },
     {
       "id": "5496396",
@@ -6750,7 +6778,9 @@
         {
           "text": "Heres to everyone who bought the dip"
         }
-      ]
+      ],
+      "category": "reaction",
+      "usage_pattern": "single panel celebrating/toasting to something with appreciation"
     },
     {
       "id": "119215120",
@@ -6833,7 +6863,9 @@
         {
           "fourth": "Checking portfolio every 5 minutes"
         }
-      ]
+      ],
+      "category": "label",
+      "usage_pattern": "diagram labels = headache types, fourth panel = real source of headache"
     },
     {
       "id": "91545132",
@@ -8047,7 +8079,9 @@
         {
           "scroll": "Your altcoin is never coming back"
         }
-      ]
+      ],
+      "category": "revelation",
+      "usage_pattern": "scroll text = uncomfortable truth, reaction = rejecting the truth"
     },
     {
       "id": "61556",
@@ -8193,7 +8227,9 @@
         {
           "text": "Grandma discovering NFTs"
         }
-      ]
+      ],
+      "category": "reaction",
+      "usage_pattern": "top = confused/shocked discovery, bottom = naive interpretation"
     },
     {
       "id": "101288",
@@ -8634,7 +8670,9 @@
         {
           "text": "When the project announces another delay"
         }
-      ]
+      ],
+      "category": "reaction",
+      "usage_pattern": "single panel showing leaving/abandoning situation when it gets bad"
     },
     {
       "id": "21735",
@@ -8790,7 +8828,9 @@
           "passenger": "I went 100x long",
           "rock2": "..."
         }
-      ]
+      ],
+      "category": "dialogue",
+      "usage_pattern": "panel 1 = happy driving, panel 2 = passenger says something, panel 3 = shocked reaction"
     },
     {
       "id": "134797956",

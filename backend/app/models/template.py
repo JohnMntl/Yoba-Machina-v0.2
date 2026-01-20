@@ -11,7 +11,7 @@ class MemeTemplate(db.Model):
     Represents a meme template with metadata about text positioning and AI context.
     Stores all information needed for AI to understand and generate memes.
     """
-    __tablename__ = "meme_templates"
+    __tablename__ = "templates"
 
     id = db.Column(db.Integer, primary_key=True)
 
@@ -135,7 +135,7 @@ class TextZone(db.Model):
     __tablename__ = "text_zones"
 
     id = db.Column(db.Integer, primary_key=True)
-    template_id = db.Column(db.Integer, db.ForeignKey("meme_templates.id"), nullable=False)
+    template_id = db.Column(db.Integer, db.ForeignKey("templates.id"), nullable=False)
 
     # Zone identification
     zone_name = db.Column(db.String(50), nullable=False)  # e.g., "top", "bottom", "left", "right"

@@ -14,7 +14,7 @@ class Generation(db.Model):
 
     id = db.Column(db.Integer, primary_key=True)
     user_id = db.Column(db.Integer, db.ForeignKey("users.id"), nullable=True)
-    template_id = db.Column(db.Integer, db.ForeignKey("meme_templates.id"), nullable=True)
+    template_id = db.Column(db.Integer, db.ForeignKey("templates.id"), nullable=True)
 
     # Generation type
     generation_type = db.Column(db.String(20), default="template")
