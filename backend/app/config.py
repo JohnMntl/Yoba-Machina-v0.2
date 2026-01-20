@@ -9,16 +9,34 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 
+def get_database_url():
+    """
+    Get database URL with proper SSL settings for Neon.
+    Neon requires SSL connections.
+    """
+    url = os.getenv("DATABASE_URL", "sqlite:///meme_generator_dev.db")
+
+    # If it's a Neon URL and doesn't have sslmode, add it
+    if "neon.tech" in url and "sslmode" not in url:
+        separator = "&" if "?" in url else "?"
+        url = f"{url}{separator}sslmode=require"
+
+    return url
+
+
 class Config:
     """Base configuration"""
     SECRET_KEY = os.getenv("SECRET_KEY", "dev-secret-key-change-in-production")
 
-    # Database
-    SQLALCHEMY_DATABASE_URI = os.getenv(
-        "DATABASE_URL",
-        f"postgresql://postgres:postgres@localhost:5432/meme_generator"
-    )
+    # Database (Neon Serverless PostgreSQL)
+    SQLALCHEMY_DATABASE_URI = get_database_url()
     SQLALCHEMY_TRACK_MODIFICATIONS = False
+
+    # SQLAlchemy engine options for Neon connection pooling
+    SQLALCHEMY_ENGINE_OPTIONS = {
+        "pool_pre_ping": True,  # Verify connections before using
+        "pool_recycle": 300,    # Recycle connections after 5 minutes
+    }
 
     # File uploads
     UPLOAD_FOLDER = BASE_DIR / "uploads"
@@ -45,10 +63,8 @@ class Config:
 class DevelopmentConfig(Config):
     """Development configuration"""
     DEBUG = True
-    SQLALCHEMY_DATABASE_URI = os.getenv(
-        "DATABASE_URL",
-        "sqlite:///meme_generator_dev.db"  # SQLite for easy dev start
-    )
+    # In dev, use DATABASE_URL from .env (Neon) or fallback to SQLite
+    SQLALCHEMY_DATABASE_URI = get_database_url()
 
 
 class ProductionConfig(Config):

@@ -9,8 +9,7 @@
 │                                                                 │
 │   SENTIMENT (настроение рынка)                                  │
 │   ├── bullish      - оптимизм, to the moon                      │
-│   ├── bearish      - пессимизм, crash, dump                     │
-│   └── neutral      - наблюдение, факты                          │
+│   └── bearish      - пессимизм, crash, dump                     │
 │                                                                 │
 │   EMOTION (эмоция мема)                                         │
 │   ├── sarcasm      - сарказм, ирония                            │
@@ -33,6 +32,12 @@
 │   ├── events       - ETF, Halving, Collapse                     │
 │   ├── culture      - CT сленг, WAGMI/NGMI                       │
 │   └── tradfi       - сравнение с традфи                         │
+│                                                                 │
+│   AI_CONTEXT (контекст для AI) [NEW]                            │
+│   ├── description  - что изображено на меме                     │
+│   ├── usage        - как правильно использовать                 │
+│   ├── text_zones   - где размещать текст                        │
+│   └── format       - формат текста (диалог, подписи, etc)       │
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
@@ -68,17 +73,6 @@
 | **Disaster Girl** | Наблюдение за крахом | "Me watching leverage traders" |
 | **Wojak Crying** | Боль от потерь | "Sold at loss, it pumped 10x" |
 | **Bogdanoff "Dump It"** | Манипуляция рынком | "He bought?" → "Dump it" |
-
-### ⚪ NEUTRAL (нейтральный)
-**Описание**: Наблюдение, факты, без явного настроя
-**Крипто-контекст**: Market analysis, on-chain data, обсуждения
-
-**Рекомендуемые мемы**:
-| Мем | Почему подходит | Крипто-пример |
-|-----|-----------------|---------------|
-| **Is This a Pigeon?** | Непонимание рынка | Person: "Retail" / Butterfly: "Red candle" / "Is this the end of crypto?" |
-| **Change My Mind** | Спорные утверждения | "ETH is better than BTC" |
-| **Always Has Been** | Открытие очевидного | "Wait, it's all speculation?" |
 
 ---
 
@@ -1045,12 +1039,99 @@ tradfi, defi, banks, institutions, etf, stock-market
 
 ---
 
-## 12. Структура templates.json (обновленная)
+## 12. AI_CONTEXT: Контекст для AI-генерации
+
+### Зачем нужен AI_CONTEXT
+
+AI_CONTEXT — это текстовое описание мема, которое передаётся в LLM при генерации.
+Без контекста AI не понимает:
+- Как выглядит мем
+- Где размещать текст
+- Какой формат юмора использовать
+- Когда мем уместен
+
+### Структура AI_CONTEXT
+
+```
+ai_context: {
+  description: "Визуальное описание мема — что изображено",
+  usage: "Как правильно использовать — когда этот мем уместен",
+  format: "Формат текста — диалог, подписи, progression",
+  crypto_hint: "Подсказка для крипто-контекста"
+}
+```
+
+### Пример AI_CONTEXT для Drake
+
+```
+"ai_context": "Two-panel vertical meme. Top panel: Drake in orange jacket
+looks away disapprovingly, hand raised in rejection. Bottom panel: Drake
+smiles and points approvingly.
+
+USAGE: Show bad/common choice (top) vs better/smarter choice (bottom).
+Classic comparison format.
+
+FORMAT: Two separate text blocks, one per panel. Top = rejected option,
+Bottom = approved option.
+
+CRYPTO HINT: Compare trading strategies, TradFi vs DeFi, paper hands vs
+diamond hands, selling vs HODLing."
+```
+
+### Пример AI_CONTEXT для Clown Applying Makeup
+
+```
+"ai_context": "Four-panel vertical progression meme. Person applies clown
+makeup step by step: (1) white base, (2) eyes/lips, (3) wig, (4) full clown.
+
+USAGE: Show progressive self-deception or copium. Each panel = deeper level
+of delusion. KEY COPIUM MEME for crypto.
+
+FORMAT: Four text blocks, one per panel. Each step = increasingly delusional
+statement. Final panel = full realization of being a clown.
+
+CRYPTO HINT: Perfect for 'it's just a correction' → 'accumulation phase' →
+'in it for the tech' → 'this is actually good for Bitcoin' progression."
+```
+
+### Компоненты AI_CONTEXT
+
+| Компонент | Описание | Пример |
+|-----------|----------|--------|
+| **description** | Что изображено визуально | "Two-panel meme, Drake in orange jacket" |
+| **usage** | Когда использовать | "Show bad vs good choice" |
+| **format** | Структура текста | "Two text blocks, one per panel" |
+| **text_zones** | Где размещать текст | "Top: rejection, Bottom: approval" |
+| **crypto_hint** | Крипто-специфика | "TradFi vs DeFi, paper vs diamond hands" |
+
+### Генерация AI_CONTEXT через Vision
+
+AI_CONTEXT генерируется через Claude Vision:
+1. Загружаем картинку шаблона
+2. Claude анализирует визуально
+3. Генерирует description, usage, format
+4. Добавляем crypto_hint вручную или через LLM
+
+---
+
+## 13. Структура templates.json (обновленная v3.0)
 
 ```json
 {
   "slug": "stonks",
   "name": "Stonks",
+
+  // AI контекст для генерации
+  "ai_context": "Stonks man meme. Low-poly 3D man in suit pointing at
+    upward arrow with 'STONKS' text. Used ironically for bad financial
+    decisions that feel like wins, or sarcastically for actual losses.
+    FORMAT: Single text block describing the 'win'.
+    CRYPTO: Perfect for ironic pump celebrations or mocking bad trades.",
+
+  // Зоны для текста
+  "text_zones": [
+    {"zone_name": "top", "description": "The situation/decision"}
+  ],
 
   // Категоризация
   "sentiment": ["bullish", "neutral"],
@@ -1077,7 +1158,7 @@ tradfi, defi, banks, institutions, etf, stock-market
 
 ---
 
-## 13. Примеры готовых мемов для генерации
+## 14. Примеры готовых мемов для генерации
 
 ### Пример 1: Bogdanoff + Leverage
 **Шаблон**: Bogdanoff
@@ -1122,7 +1203,7 @@ tradfi, defi, banks, institutions, etf, stock-market
 
 ---
 
-## 14. Следующие шаги
+## 15. Следующие шаги
 
 1. **Обновить templates.json** — добавить новые поля категоризации
 2. **Загрузить MVP мемы** — минимум 18 шаблонов с картинками
